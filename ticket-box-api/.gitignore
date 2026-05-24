@@ -1,0 +1,10 @@
+# Live environment — contains mnemonic & API key; NEVER commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# App state
+ticket_counter.json

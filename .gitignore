@@ -1,0 +1,20 @@
+# ── Node / Frontend ────────────────────────────────────────────────────────────
+ticket-box-ui/node_modules/
+ticket-box-ui/dist/
+ticket-box-ui/.env.local
+ticket-box-ui/.env.*.local
+
+# ── Python / Backend ───────────────────────────────────────────────────────────
+ticket-box-api/venv/
+ticket-box-api/__pycache__/
+ticket-box-api/*.pyc
+ticket-box-api/*.pyo
+ticket-box-api/.env
+ticket-box-api/ticket_counter.json
+
+# ── OS / Editor ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
